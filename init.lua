@@ -45,6 +45,7 @@ vim.pack.add({
     { src = "https://github.com/echasnovski/mini.pick" },
     { src = "https://github.com/echasnovski/mini.pairs" },
     { src = "https://github.com/Bekaboo/dropbar.nvim" },
+    { src = "https://github.com/OXY2DEV/markview.nvim"}
 })
 
 require "mini.pick".setup()
